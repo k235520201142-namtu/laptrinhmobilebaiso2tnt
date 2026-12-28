@@ -12,6 +12,7 @@
 /captures
 .externalNativeBuild
 .cxx
+/.idea/
 
 # File de bai va ban nhap tam thoi (khong day len repo nop bai)
 Bai_tap_so_2.html
